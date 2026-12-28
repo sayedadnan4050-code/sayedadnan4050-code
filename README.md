@@ -57,9 +57,9 @@ Customer support professional with experience handling **70+ customer calls a da
 
 ---
 
-## 📊 Featured Project
+## 📊 Projects
 
-### Customer Support Performance Dashboard — Power BI
+### 1. Customer Support Performance Dashboard — Power BI
 
 A dashboard built to understand support performance at a glance: ticket volume, resolution rate, customer satisfaction and resolution time.
 
@@ -72,6 +72,14 @@ A dashboard built to understand support performance at a glance: ticket volume, 
 | Average resolution time | 24.58 hours |
 | Top category | Delivery Delay (702 tickets) |
 | Top channel | WhatsApp (672 tickets) |
+
+<sub>Practice data</sub>
+
+### 2. [Customer Support Analysis — SQL](https://github.com/sayedadnan4050-code/customer-support-sql-analysis)
+
+The same 2,500-ticket dataset analysed in MySQL with 12 queries: resolution rate, agent performance, monthly trend, weekend vs weekday, channel and city breakdowns, unresolved urgent tickets, and how CSAT changes with resolution time.
+
+**Concepts:** `GROUP BY` · `CASE WHEN` · `DATE_FORMAT` · aggregate functions
 
 <sub>Practice data</sub>
 
