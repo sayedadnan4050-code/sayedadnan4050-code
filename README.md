@@ -63,6 +63,10 @@ Customer support professional with experience handling **70+ customer calls a da
 
 A dashboard built to understand support performance at a glance: ticket volume, resolution rate, customer satisfaction and resolution time.
 
+<div align="center">
+<img src="dashboard.svg" width="100%" alt="Customer Support Performance Dashboard" />
+</div>
+
 | Metric | Result |
 | --- | ---: |
 | Total tickets analysed | 2,500 |
